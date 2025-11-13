@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Input_output_bindings": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7131",
+      "launchBrowser": false
+    }
+  }
+}
