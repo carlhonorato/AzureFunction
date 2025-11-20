@@ -7,6 +7,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HttpTrigger-demo", "HttpTri
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Input-output-bindings", "Input-output-bindings\Input-output-bindings.csproj", "{A8C369FF-1029-492B-8856-AE2CFA5254C3}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimerTrigger-demo", "TimerTrigger-demo\TimerTrigger-demo.csproj", "{5FB3CB38-44D2-4FCA-B22B-7B95A508C6C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QueueTrigger-Demo", "QueueTrigger-Demo\QueueTrigger-Demo.csproj", "{AB5B3255-F446-4476-B793-FCC00D066443}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +25,14 @@ Global
 		{A8C369FF-1029-492B-8856-AE2CFA5254C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A8C369FF-1029-492B-8856-AE2CFA5254C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A8C369FF-1029-492B-8856-AE2CFA5254C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5FB3CB38-44D2-4FCA-B22B-7B95A508C6C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5FB3CB38-44D2-4FCA-B22B-7B95A508C6C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5FB3CB38-44D2-4FCA-B22B-7B95A508C6C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5FB3CB38-44D2-4FCA-B22B-7B95A508C6C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB5B3255-F446-4476-B793-FCC00D066443}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB5B3255-F446-4476-B793-FCC00D066443}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB5B3255-F446-4476-B793-FCC00D066443}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB5B3255-F446-4476-B793-FCC00D066443}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
